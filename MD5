@@ -1,0 +1,16 @@
+3b178ebad232fb8601a64f004049bbe8 *DESCRIPTION
+03323cb7ef103cbd169b808e7aee7fa7 *NAMESPACE
+097b4612ac0d03bd63af7557f7e1c8da *R/FDlay.R
+3f9c21ec2b221824602e4794c0e5d14e *R/SFaov.R
+f0904326a1fe8933c1b6856cda88e288 *R/TFaov.R
+9d468939dc5ec76634901da67d244bad *R/data-doc.R
+92321fa73235586a11b223f145e895aa *R/globals.R
+21066aac35c08c1d3e3a24d97bdaa8fe *data/Gnutdataset.rda
+f73d6648072a1ce947ba9ef91db87ec7 *data/Ricedataset.rda
+13c82e18ead13d049e4b1f8fcf902d2b *data/Soildataset.rda
+8bc3a6ac52a5d2003950f3117a44f520 *man/Gnutdataset.Rd
+4d8f364628529871d5d048413e47d1f0 *man/Ricedataset.Rd
+b491834159f26c52c708d79ddac8a1cb *man/Soildataset.Rd
+89ba873bf13d5bf8f414aa59ec58fd2e *man/aov_of.Rd
+322ae3b940c53164e80bc8d33fc93ff3 *man/aov_tf.Rd
+1f9b14fbf222ccb72ea3dc55e04ccb3c *man/fld_layout.Rd
