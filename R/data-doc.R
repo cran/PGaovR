@@ -1,6 +1,6 @@
-#' Groundnut Dataset
+#' Groundnut Data set
 #'
-#' Hypothetical dataset for single-factor groundnut experiment.
+#' Hypothetical data set for single-factor groundnut experiment.
 #'
 #' @format A data frame with 24 observations and 10 variables:
 #' \describe{
@@ -21,9 +21,9 @@
 "Gnutdataset"
 
 
-#' Soil Dataset
+#' Soil Data set
 #'
-#' Hypothetical dataset for single-factor soil experiment.
+#' Hypothetical data set for single-factor soil experiment.
 #'
 #' @format A data frame with 33 observations and 15 variables:
 #' \describe{
@@ -49,9 +49,9 @@
 "Soildataset"
 
 
-#' Rice Dataset
+#' Rice Data set
 #'
-#' Hypothetical dataset for two-factor experiment (treatment and spacing).
+#' Hypothetical data set for two-factor experiment (treatment and spacing).
 #'
 #' @format A data frame with 96 observations and 11 variables:
 #' \describe{
